@@ -1,6 +1,8 @@
-x1=int(input("x1: "))
-x2=int(input("x2:"))
-y1=int(input("y1: "))
-y2=int(input("y2: "))
 import math
-print(f"la distance est: {math.sqrt((x2-x1)**2+(y2-y1)**2)}")
+x1=float(input("x1: "))
+y1=float(input("x2: "))
+x2=float(input("y1: "))
+y2=float(input("y2: "))
+
+distance=math.sqrt(((x2-x1) ** 2 )+ ((y2-y1) ** 2))
+print(f"la distance est: {distance:.2f}")
